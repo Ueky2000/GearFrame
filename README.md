@@ -33,4 +33,6 @@ GearFrame 采用**部分付费（免费可用 + Pro 一次性买断）**模式�
 
 ## 问题与机型反馈
 
+反馈 Android 大图导出或 HEIC 导入问题时，可参考[复测步骤和 Issue 模板](docs/android-photo-feedback.md)。
+
 如遇到使用问题或有希望新增的相机 / 手机机型，欢迎在本仓库提交 [Issue](https://github.com/Ueky2000/GearFrame/issues) 或在 App 内使用机型许愿池。
