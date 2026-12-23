@@ -18,7 +18,7 @@ GearFrame 是一款纯本地离线运行的摄影成片展示排版工具：将�
 ## 下载最新版
 
 - **GitHub Releases**：前往 [Releases 页面](https://github.com/Ueky2000/GearFrame/releases/latest) 下载最新 Android APK（当前 1.3.3，需 Android 8.0+）。
-- **官网直链**：https://www.uekyphoto.com/gearframe/
+- **官网直链**：https://www.gearframe.cn
 
 ## 免费版与 Pro 说明
 
