@@ -2,7 +2,7 @@
 
 > 本仓库仅用于 **GearFrame** 官方安装包发布、版本记录与问题 / 机型反馈。GearFrame 为闭源项目，本仓库不包含任何源代码。
 
-官网介绍与国内直链下载：https://www.uekyphoto.com/gearframe/
+官网介绍与国内直链下载：https://www.gearframe.cn
 
 ## 简介
 
